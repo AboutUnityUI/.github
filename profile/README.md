@@ -14,18 +14,23 @@
 
 ## 列表与组件
 
-- **循环与复用列表**　[LoopScrollRect](https://github.com/AboutUnityUI/LoopScrollRect) · [FancyScrollView](https://github.com/AboutUnityUI/FancyScrollView) · [UITableViewForUnity](https://github.com/AboutUnityUI/UITableViewForUnity) · [Unity-Pooled-Scroll-List](https://github.com/AboutUnityUI/Unity-Pooled-Scroll-List)
+- **循环与复用列表**　[LoopScrollRect](https://github.com/AboutUnityUI/LoopScrollRect) · [FancyScrollView](https://github.com/AboutUnityUI/FancyScrollView) · [UITableViewForUnity](https://github.com/AboutUnityUI/UITableViewForUnity) · [Unity-PooledScrollList](https://github.com/AboutUnityUI/Unity-PooledScrollList)
 - **滚动、吸附与性能**　[simple-scroll-snap](https://github.com/AboutUnityUI/simple-scroll-snap) · [SuperScrollView](https://github.com/AboutUnityUI/SuperScrollView) · [ScrollList](https://github.com/AboutUnity/ScrollList)
-- **翻页、菜单与选择器**　[Unity3DBookPageCurl](https://github.com/AboutUnityUI/Unity3DBookPageCurl) · [simple-side-menu](https://github.com/AboutUnityUI/simple-side-menu) · [Unity_PickerWheelUI](https://github.com/AboutUnityUI/Unity_PickerWheelUI)
+- **翻页、菜单与选择器**　[UnityBookPageCurl](https://github.com/AboutUnityUI/UnityBookPageCurl) · [simple-side-menu](https://github.com/AboutUnityUI/simple-side-menu) · [Unity_PickerWheelUI](https://github.com/AboutUnityUI/Unity_PickerWheelUI)
 - **图表、字体与空间文字**　[XCharts](https://github.com/AboutUnityUI/XCharts) · [native-fonts-unity](https://github.com/AboutUnity/native-fonts-unity) · [UnityTextDrawer](https://github.com/AboutUnity/UnityTextDrawer)
-- **圆形图、绘线与绘画**　[Unity-CircleImage](https://github.com/AboutUnity/Unity-CircleImage) · [drawLine](https://github.com/AboutUnity/drawLine) · [UnityPaint-1](https://github.com/AboutUnity/UnityPaint-1)
-- **颜色选择**　[UnityColorPicker_mmaletin](https://github.com/AboutUnity/UnityColorPicker_mmaletin) · [unity-immediate-color-picker](https://github.com/AboutUnity/unity-immediate-color-picker)
-- **红点提示**　[RedDotGraph](https://github.com/AboutUnityUI/RedDotGraph) · [RedDotSystem_qqw1584913629](https://github.com/AboutUnityUI/RedDotSystem_qqw1584913629) · [UnityRedDot](https://github.com/AboutUnityUI/UnityRedDot)
+- **圆形图、绘线与绘画**　[Unity-CircleImage](https://github.com/AboutUnity/Unity-CircleImage) · [drawLine](https://github.com/AboutUnity/drawLine) · [UnityPaint-BrushPalette](https://github.com/AboutUnity/UnityPaint-BrushPalette)
+- **颜色选择**　[UnityColorPicker-ShaderUI](https://github.com/AboutUnity/UnityColorPicker-ShaderUI) · [unity-immediate-color-picker](https://github.com/AboutUnity/unity-immediate-color-picker)
+- **红点提示**　[RedDotGraph](https://github.com/AboutUnityUI/RedDotGraph) · [RedDotSystem](https://github.com/AboutUnityUI/RedDotSystem) · [UnityRedDot](https://github.com/AboutUnityUI/UnityRedDot)
 
 ## 交互
 
 - **摇杆、触摸与拖拽**　[TwoJoystickPro](https://github.com/AboutUnityUI/TwoJoystickPro) · [Unity3d-Touch-Input-Console](https://github.com/AboutUnity/Unity3d-Touch-Input-Console) · [DragDemo](https://github.com/AboutUnity/DragDemo)
 - **刮擦与缩放**　[ScratchImage](https://github.com/AboutUnity/ScratchImage) · [simple-zoom](https://github.com/AboutUnity/simple-zoom)
+
+## 同名项目怎么选
+
+- **表情文本**　[字体着色器](https://github.com/AboutUnityUI/EmojiText) · [图标、链接和按钮](https://github.com/AboutUnityUI/EmojiText-RichText)
+- **UGUI 源码**　[506638093 优化版](https://github.com/AboutUnityUI/UGUI) · [Unity-Technologies 源码](https://github.com/AboutUnityUI/uGUI-Unity-Technologies)
 
 ---
 
