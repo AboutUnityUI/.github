@@ -14,6 +14,8 @@
 
 ## 列表与组件
 
+- [com.unity.uiextensions](https://github.com/AboutUnityUI/com.unity.uiextensions) 提供 Unity UI 扩展组件，[旧版示例](https://github.com/AboutUnityUI/com.unity.uiextensions/tree/Examples)供历史版本参考。
+
 - **循环与复用列表**　[LoopScrollRect](https://github.com/AboutUnityUI/LoopScrollRect) · [FancyScrollView](https://github.com/AboutUnityUI/FancyScrollView) · [UITableViewForUnity](https://github.com/AboutUnityUI/UITableViewForUnity) · [Unity-PooledScrollList](https://github.com/AboutUnityUI/Unity-PooledScrollList)
 - **滚动、吸附与性能**　[simple-scroll-snap](https://github.com/AboutUnityUI/simple-scroll-snap) · [SuperScrollView](https://github.com/AboutUnityUI/SuperScrollView) · [AboutUnity/ScrollList](https://github.com/AboutUnity/ScrollList)
 - **翻页、菜单与选择器**　[UnityBookPageCurl](https://github.com/AboutUnityUI/UnityBookPageCurl) · [simple-side-menu](https://github.com/AboutUnityUI/simple-side-menu) · [Unity_PickerWheelUI](https://github.com/AboutUnityUI/Unity_PickerWheelUI)
