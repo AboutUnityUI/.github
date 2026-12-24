@@ -42,6 +42,8 @@
 
 ## 相关项目
 
+- [HSV Color Picker](https://github.com/AboutUnityUI/HSV-Color-Picker-Unity) 提供颜色选择器。使用 upm 分支前需安装 TextMeshPro。
+
 [AboutUnity/ParticleEffectForUGUI](https://github.com/AboutUnity/ParticleEffectForUGUI) · [AboutUnity/RedDotSystem](https://github.com/AboutUnity/RedDotSystem) · [AboutUnityFramework/FairyGUI-unity](https://github.com/AboutUnityFramework/FairyGUI-unity) · [Game-Challenge/UI-Toolkit-Plus](https://github.com/Game-Challenge/UI-Toolkit-Plus)
 
 ## 相关专题
